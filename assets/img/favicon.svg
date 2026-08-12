@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="12" fill="#0f6f4e"/>
+  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 40 L14 26 L32 16 L50 26 L50 40" fill="rgba(255,255,255,0.12)"/>
+    <path d="M14 40 L50 40"/>
+    <path d="M20 40 L20 30 M32 40 L32 26 M44 40 L44 30"/>
+  </g>
+  <g fill="#f59e0b" stroke="none">
+    <circle cx="24" cy="46" r="2.5"/>
+    <circle cx="32" cy="46" r="2.5"/>
+    <circle cx="40" cy="46" r="2.5"/>
+  </g>
+  <text x="32" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#ffffff">PURE</text>
+</svg>

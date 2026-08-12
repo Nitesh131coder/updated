@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /assets/raw/
+
+# Sitemap
+Sitemap: https://pureestatecleaning.com.au/sitemap.xml
